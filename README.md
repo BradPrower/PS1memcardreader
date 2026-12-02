@@ -5,7 +5,7 @@ Qt6 PS1 memory card manager inspired by MemcardRex.
 ## Build
     sudo apt install qt6-base-dev libusb-1.0-0-dev cmake g++     # Debian/Ubuntu
     cmake -B build && cmake --build build -j
-    ./build/memcardrex-linux [card files...]
+    ./build/ps1memcardreader [card files...]
 
 ## Right-click menu on a save
 Edit save header (region/product code/identifier), Edit save comment (stored in .gme files),
