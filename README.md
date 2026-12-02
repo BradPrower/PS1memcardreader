@@ -1,4 +1,4 @@
-# MemcardRex Linux
+# PS1 Memcard Reader for Linux
 
 Qt6 PS1 memory card manager inspired by MemcardRex.
 
